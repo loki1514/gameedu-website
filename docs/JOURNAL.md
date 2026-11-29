@@ -21,7 +21,7 @@
   - Contact details, event dates and the partner list are placeholders. They need real information before launch.
   - The enquiry forms do not send anything yet. They need an email or CRM destination.
   - No real photos of campus, students or faculty, because none were supplied.
-  - Not deployed anywhere. It runs on this computer only, for review.
+  - Not deployed as a live website. The code is in a public GitHub repository, github.com/loki1514/gameedu-website (added 2026-11-30), so anyone can download and run it, but no one can browse it as a site yet.
 - **Open questions for the founder:**
   - Which direction (or which mix) should become the real site?
   - Is "Synergeversity" a public brand that should appear on the site, or an internal program name?
